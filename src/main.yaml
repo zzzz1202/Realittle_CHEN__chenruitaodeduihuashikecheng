@@ -1,11 +1,11 @@
 $schema: Dialog
 
 对话:
-  标题: 对话标题
+  标题: 1111q
 
   人物列表:
-    - 姓名: 毛毛  #第一个人物昵称
-      地址: https://static.cleword.cn/uploads/e9937b29/7lF_laun5RonFfosfZH6K.png
+    - 姓名: 若木娘  #第一个人物昵称
+      地址: https://static.cleword.cn/uploads/e582cfb7/nyNf-kTLvVIEBYd2Pzpw-.webp.png
                 #图片可以通过上方工具栏的图片功能上传
     - 姓名: 大乾  #第二个人物昵称
       方向: right   #定位该人物为右侧弹出
@@ -14,7 +14,23 @@ $schema: Dialog
   
   内容:
     - 发言:
-        谁: 毛毛  #人物一定要对应上方人物列表中的人物
+        谁: 毛毛 # 姓名，必须跟创建好的 人物列表 姓名 对应
+        说: 
+        - 我来啦 # 人物讲述的话
+    - 图片:
+        地址: https://static.cleword.cn/uploads/e582cfb7/RBL9yltsnxNmXRfNm-7NW.webp.png
+        
+    - 发言:
+        谁: 大乾
+        说:
+          - 企微文档
+    - 发言:
+        谁: 大乾
+        说:
+          - 666q
+
+    - 发言:
+        谁: 若木娘  #人物一定要对应上方人物列表中的人物
         说:
         - hello,我是课灵小馆课程设计顾问毛毛。 #对话格式
         - 来指导大家如果创作一门新课程
