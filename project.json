@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "陈锐涛的对话式课程（试验）",
+  "description": "123",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "陈锐涛的对话式课程",
-  "description": ""
+  "cover": "https://static.cleword.cn/uploads/e582cfb7/cxDbX9fzrZx3jps36Tc8X.webp.png"
 }
