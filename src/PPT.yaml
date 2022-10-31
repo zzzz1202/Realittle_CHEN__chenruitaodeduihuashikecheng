@@ -5,20 +5,24 @@ $schema: Slideshow
 
   内容:
     - 文本: |
-       ## 这里是重点信息
-       <img src="https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png" height="50%" width="50%" />
+       ##角色：毛毛
 
+       <div style="bottom:0;">
+       <img src="https://static.cleword.cn/uploads/488d04a9/niHPlTiFrOxFXXFxUYZwy.webp.png" height="50%" width="50%" />
+       你好呀，欢迎来到日语学习课堂！
+       </div>
 
-        <audio style="align:center;" id="皆さん_こんにちは" src="https://dict.youdao.com/dictvoice?audio=皆さん、こんにちは&le=jap&type=2" onprogress="
+       <audio style="align:center;" id="皆さん_こんにちは" src="https://dict.youdao.com/dictvoice?audio=皆さん、こんにちは&le=jap&type=2" onprogress="
           bgStyle = document.getElementById('slider').style;
           bgStyle.background='url(https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp) no-repeat center center'; "/>
 
-    
-
-    - 图片:
-        https://res.pandateacher.com/cfxy-19-2019626204216.png
     - 文本: |
-        ## 这里也是重点信息
+       ##角色：大乾
+
+       <div style="bottom:0;">
+       <img src="https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png" height="50%" width="50%" />
+       你好你好~初来乍到，请多多指教~
+       </div>
         
     - 图文:
         图片: https://res.pandateacher.com/cfxy-19-2019626204216.png
