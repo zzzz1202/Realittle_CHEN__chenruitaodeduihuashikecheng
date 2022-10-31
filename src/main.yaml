@@ -20,10 +20,8 @@ $schema: Dialog
           我来啦!
           <audio src="https://dict.youdao.com/dictvoice?audio=皆さん、こんにちは&le=jp" onprogress="
           bgStyle = document.getElementById('dialog-scroller').style;
-          bgStyle.background='url(https://static.cleword.cn/uploads/e582cfb7/nyNf-kTLvVIEBYd2Pzpw-.webp.png) no-repeat ';
-          background-origin:content-box;
-          "
-          controls/>
+          bgStyle.background='url(https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp) no-repeat center center';
+          "/>
 
     - 图片:
         地址: https://static.cleword.cn/uploads/e582cfb7/RBL9yltsnxNmXRfNm-7NW.webp.png
