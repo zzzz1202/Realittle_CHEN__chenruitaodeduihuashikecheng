@@ -71,8 +71,8 @@ $schema: Slideshow
           bgStyle.background='url(https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp) no-repeat center center';"/>
 
     - 文本: |
-       ## 
-       ##点击这里，跟我一起了解吧！
+       ##点击这里
+       ##跟我一起了解吧！
 
 
        
