@@ -8,9 +8,9 @@ $schema: Slideshow
        # 50音导学课
        ##角色：毛毛
 
-       <div style="bottom:0;">
-       <img src="https://static.cleword.cn/uploads/488d04a9/niHPlTiFrOxFXXFxUYZwy.webp.png" height="60%" width="60%" />
-       你好呀，欢迎来到学习课堂！
+       <div style="https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp">
+       <img src="https://res.pandateacher.com/MEHHIJFJ1594180867994.png" height="50%" width="50%" />
+       <div style="background-color:white;">你好呀，欢迎来到学习课堂！
           <p><strong>
             <ruby><rb>こんにちは</rb><rt>ko n ni chi wa</rt></ruby>
             ！
@@ -18,19 +18,20 @@ $schema: Slideshow
             <ruby><rb>クラス</rb><rt>ku ra su</rt></ruby>
             <ruby><rb>へ</rb><rt>he</rt></ruby>
             <ruby><rb>ようこそ</rb><rt>yo u ko so</rt></ruby>！
-          </strong></p>
+          </strong></p></div>
        </div>
 
        <audio style="align:center;" id="皆さん_こんにちは" src="https://dict.youdao.com/dictvoice?audio=皆さん、こんにちは&le=jap&type=2" onprogress="
           bgStyle = document.getElementById('slider').style;
-          bgStyle.background='url(https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp) no-repeat center center'; "/>
+          bgStyle.background='url(https://res.pandateacher.com/8NUYXX4C1592549183901.jpg) no-repeat center center'; "/>
 
     - 文本: |
        #　　
        ##角色：大乾
 
-       <div style="bottom:0;">
+      
        <img src="https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png" height="70%" width="70%" />
+        <div style="background-color:white;">
        你好你好~初来乍到，请多多指教~
        <p><strong>
             <ruby><rb>はじめまして</rb><rt>ha ji me ma shi te</rt></ruby>
@@ -43,13 +44,22 @@ $schema: Slideshow
        </div>
 
     - 文本: |
+       ## 知道日语和汉语的联系和区别么？
+
+
+       <img height="70%" width="70%" src="https://res.pandateacher.com/7NEYRCV51594793363538.png" />
+
+    - 文本: |
        ## 你们知道怎么记忆50音么？
        ##　　
        ##　　
 
-       <div style="bottom:0;">
+       
        <img src=" https://jwxt.scau.edu.cn/Njw2017/static/theme/images/login_icon.png" height="110%" width="110%" />
-       点击这里，跟我一起了解吧！
+       <div style="background-color:white;">
+       　　
+        点击这里，跟我一起了解吧！
+       　　
        </div>
       
     - 调用: 对话场景介绍
