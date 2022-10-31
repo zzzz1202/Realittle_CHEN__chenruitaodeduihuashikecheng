@@ -9,7 +9,9 @@ $schema: Slideshow
 
     - 文本: |
         ## 可以有一些更灵活的配置
-        
+        <audio  id="皆さん" src="https://dict.youdao.com/dictvoice?audio=皆さん&le=jap&type=2" onprogress="
+          bgStyle = document.getElementById('slider').style;
+          bgStyle.background='url(https://static.cleword.cn/uploads/e582cfb7/Dr93-x2AEwsAb1vMJQPpF.webp.png) no-repeat center center'; "/>
     - 故事:
         - 布局:
             可视宽度: 大
