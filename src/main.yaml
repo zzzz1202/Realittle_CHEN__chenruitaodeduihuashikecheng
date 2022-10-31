@@ -9,7 +9,7 @@ $schema: Slideshow
        ##角色：毛毛
 
        <div style="bottom:0;">
-       <img src="https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png" height="50%" width="50%" />
+       <img src="https://static.cleword.cn/uploads/488d04a9/niHPlTiFrOxFXXFxUYZwy.webp.png" height="50%" width="50%" />
        你好呀，欢迎来到学习课堂！
           <p><strong>
             <ruby><rb>こんにちは</rb><rt>ko n ni chi wa</rt></ruby>
@@ -26,15 +26,17 @@ $schema: Slideshow
           bgStyle.background='url(https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp) no-repeat center center'; "/>
 
     - 文本: |
+       # 50音导学课
        ##角色：大乾
 
        <div style="bottom:0;">
-       <img src="https://pixabay.com/get/g9c6ec07129cd3f7f4be42d94f512c79985304613c5fca6c62ab53f4faecdc85616d0b0aaa0568f56006c64616b8977336106d8e3f1c4cebd91b6fbfff44086ed5df98bab280cecc4aecba35f3bd3ed0d_1280.png" height="50%" width="50%" />
+       <img src="https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png" height="50%" width="50%" />
        你好你好~初来乍到，请多多指教~
        </div>
 
     - 文本: |
-       ##角色：大乾
+       # 50音导学课
+       ##　　
 
        <div style="bottom:0;">
        <img src=" https://jwxt.scau.edu.cn/Njw2017/static/theme/images/login_icon.png" height="50%" width="50%" />
