@@ -8,10 +8,9 @@ $schema: Slideshow
        # 50音导学课
        ##角色：毛毛
 
-       <div style="https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp">
+       <div>
        <img src="https://res.pandateacher.com/MEHHIJFJ1594180867994.png" height="50%" width="50%" />
        <div style="
-   
         padding:14px; 
         border-color: #2196F3;
         border-width: 6px; 
@@ -30,43 +29,56 @@ $schema: Slideshow
 
        <audio style="align:center;" id="皆さん_こんにちは" src="https://dict.youdao.com/dictvoice?audio=皆さん、こんにちは&le=jap&type=2" onprogress="
           bgStyle = document.getElementById('slider').style;
-          bgStyle.background='url(https://static.cleword.cn/uploads/e582cfb7/j-YgjRCXE8-3PYpkttg3F.webp.png) no-repeat center center';"/>
+          bgStyle.background='url(https://static.cleword.cn/uploads/e582cfb7/O9Def4tIS2aTRwu-B7IGv.webp.png) no-repeat center center';"/>
 
     - 文本: |
-       #　　
+
        ##角色：大乾
 
-      
-       <img src="https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png" height="70%" width="70%" />
-        <div style="background-color: #ffffff!important;padding: 14px;border-left: 6px solid #ccc!important;border-color: #2196F3!important;">
-       你好你好~初来乍到，请多多指教~
+       <div>
+       <img src="https://res.pandateacher.com/LZIIUJSH1593746026692.png" height="50%" width="50%" />
+        <div style="
+        background-color: #ffffff!important;
+        padding: 14px;border-left: 6px solid #ccc!important;
+        border-color: #2196F3!important;"> 你好你好~初来乍到，请多多指教~
        <p><strong>
             <ruby><rb>はじめまして</rb><rt>ha ji me ma shi te</rt></ruby>
             、
-            <ruby><rb>今後とも</rb><rt>kon go to mo</rt></ruby>
+            <ruby><rb>どうぞ</rb><rt>do u zo</rt></ruby>
             <ruby><rb>よろしく</rb><rt>yo ro shi ku</rt></ruby>
             <ruby><rb>お願い</rb><rt>o ne ga i</rt></ruby>
-            <ruby><rb>します</rb><rt>shi ma su</rt></ruby>～
-          </strong></p>
+            <ruby><rb>します</rb><rt>shi ma su</rt></ruby>
+          </strong></p></div>
        </div>
 
     - 文本: |
-       ## 知道日语和汉语的联系和区别么？
+       ##角色：毛毛
 
+       <div style="https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp">
+       <img src="https://res.pandateacher.com/MEHHIJFJ1594180867994.png" height="50%" width="50%" />
+       <div style="
+        padding:14px; 
+        border-color: #2196F3;
+        border-width: 6px; 
+        background-color: white; 
+        border-radius: 50px!important;"> 
+        知道日语和汉语的联系和区别么？
+        <p>你们知道怎么记忆50音么？</p>
+       </div>
 
-       <img height="70%" width="70%" src="https://res.pandateacher.com/7NEYRCV51594793363538.png" />
+       <audio style="align:center;" id="皆さん" src="https://dict.youdao.com/dictvoice?audio=皆さん&le=jap&type=2" onprogress="
+          bgStyle = document.getElementById('slider').style;
+          bgStyle.background='url(https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp) no-repeat center center';"/>
 
     - 文本: |
-       ## 你们知道怎么记忆50音么？
-       ##　　
-       ##　　
+       ## 
+       ##　点击这里，跟我一起了解吧！
+
 
        
-       <img src=" https://jwxt.scau.edu.cn/Njw2017/static/theme/images/login_icon.png" height="110%" width="110%" />
-       <div style="background-color: #ffffff!important;padding: 14px;border: 6px solid #ccc!important;border-color: #2196F3!important;">
-       　　
-        点击这里，跟我一起了解吧！
-       　　
+       <img style="margin: 0 auto;border: 6px solid #ccc!important;" src="https://img.zcool.cn/community/01415f5996acdaa8012156038f6b78.gif" height="80%" width="80%" />
+       <div style="background-color: #ffffff!important;padding: 14px;border: 6px solid #ccc!important;border-color: #2196F3!important; border-radius: 50px!important;">
+        若木小课堂即将开始，请打开你的小本本，做好笔记噢~
        </div>
       
     - 调用: 对话场景介绍
