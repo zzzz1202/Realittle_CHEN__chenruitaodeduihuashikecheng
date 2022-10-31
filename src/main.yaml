@@ -1,101 +1,44 @@
-$schema: Dialog
+$schema: Slideshow
 
-对话:
-  标题: 1111q
+幻灯片:
+  标题: PPT
 
-  人物列表:
-    - 姓名: 若木娘  #第一个人物昵称
-      地址: https://static.cleword.cn/uploads/e582cfb7/nyNf-kTLvVIEBYd2Pzpw-.webp.png
-                #图片可以通过上方工具栏的图片功能上传
-    - 姓名: 大乾  #第二个人物昵称
-      方向: right   #定位该人物为右侧弹出
-      地址: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
-                  #图片可以通过上方工具栏的图片功能上传
-  
   内容:
-    - 发言:
-        谁: 毛毛 # 姓名，必须跟创建好的 人物列表 姓名 对应
-        说: 
-        - |
-          我来啦!
-          <audio src="https://dict.youdao.com/dictvoice?audio=皆さん、こんにちは&le=jp" onprogress="
-          bgStyle = document.getElementById('dialog-scroller').style;
-          bgStyle.background='url(https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp) no-repeat center center';
-          "/>
+    - 文本: |
+       # 50音导学课
+       ##角色：毛毛
 
-    - 图片:
-        地址: https://static.cleword.cn/uploads/e582cfb7/RBL9yltsnxNmXRfNm-7NW.webp.png
-        
-    - 发言:
-        谁: 大乾
-        说:
-          - 企微文档
-    - 发言:
-        谁: 大乾
-        说:
-          - 666q
+       <div style="bottom:0;">
+       <img src="https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png" height="50%" width="50%" />
+       你好呀，欢迎来到学习课堂！
+          <p><strong>
+            <ruby><rb>こんにちは</rb><rt>ko n ni chi wa</rt></ruby>
+            ！
+            <ruby><rb>日本語</rb><rt>ni hon go</rt></ruby>
+            <ruby><rb>クラス</rb><rt>ku ra su</rt></ruby>
+            <ruby><rb>へ</rb><rt>he</rt></ruby>
+            <ruby><rb>ようこそ</rb><rt>yo u ko so</rt></ruby>！
+          </strong></p>
+       </div>
 
-    - 发言:
-        谁: 若木娘  #人物一定要对应上方人物列表中的人物
-        说:
-        - hello,我是课灵小馆课程设计顾问毛毛。 #对话格式
-        - 来指导大家如果创作一门新课程
-    #注意各个层级的缩进关系哦！
-    - 发言:
-        谁: 大乾
-        说:
-        - 我是毛毛老师的小助手大乾。
-        - 帮助毛毛老师做语法的演示补充。
-    - 发言:
-        谁: 毛毛
-        说:
-        - 好的，大乾同学。
-        - 我们现在展示的就是一个完整的对话，记得如果要加同一个人的会话要注意保持格式哦～
-        - 接下来我们来演示下分支功能。
-    - 发言:
-        谁: 大乾
-        说:
-        - 就是不同的选择会展现后续不同的内容哦～
-    - 单选:
-        选项:
-        - 选项A（分支1）
-        - 选项B（分支2）
-    #如果不需要分支功能可以不添加下方匹配语法
-    - 匹配:
-      - 模式: 选项A（分支1）
-        内容:
-        - 发言:
-            谁: 毛毛
-            说:
-            - 在分支中，我们依然可以匹配。
-            - 你选择了 A 选项，带大家看一下我们的目录，通过目录可以跳转到自己想看的功能页。
-            - 可以利用目录功能选择自己感兴趣的内容了解
-        
-        - 调用: 目录
-    
-      - 模式: 选项B（分支2）
-        内容:
-        - 发言:
-            谁: 大乾
-            说:
-            - 虽然A选项很重要，但是你选择了 B 选项，我就带你玩玩我们的练习小组件。
-            - 当然，后面还是会带你了解A选项的分支，期待喽！
-            - 下面是一个 **卡片** 示例
-        #这里要注意内容的缩进关系哦！    
-        - 卡片:
-            姓名: 大乾
-            路径: 场景卡片
-            标题: ✅分支测试题
-            描述: 点击查看
-        #卡片语法中路径就是左侧文件的相对路径，这里对应“场景卡片.yaml”
-        - 撒花:
-        - 撒花:
-        #动态效果展示
-        - 发言:
-            谁: 大乾
-            说:
-            - 做完了测试题，那我们的卡片功能就展示完毕啦！开动你的脑筋，创作新的项目吧！
-            - 但是你有好好查看A分支，错过了我再带你了解一下A分支
-        - 调用: 目录
-  
-    
+       <audio style="align:center;" id="皆さん_こんにちは" src="https://dict.youdao.com/dictvoice?audio=皆さん、こんにちは&le=jap&type=2" onprogress="
+          bgStyle = document.getElementById('slider').style;
+          bgStyle.background='url(https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp) no-repeat center center'; "/>
+
+    - 文本: |
+       ##角色：大乾
+
+       <div style="bottom:0;">
+       <img src="https://pixabay.com/get/g9c6ec07129cd3f7f4be42d94f512c79985304613c5fca6c62ab53f4faecdc85616d0b0aaa0568f56006c64616b8977336106d8e3f1c4cebd91b6fbfff44086ed5df98bab280cecc4aecba35f3bd3ed0d_1280.png" height="50%" width="50%" />
+       你好你好~初来乍到，请多多指教~
+       </div>
+
+    - 文本: |
+       ##角色：大乾
+
+       <div style="bottom:0;">
+       <img src=" https://jwxt.scau.edu.cn/Njw2017/static/theme/images/login_icon.png" height="30%" width="30%" />
+       你们知道怎么记忆50音么？现在就跟我一起了解吧！
+       </div>
+      
+    - 调用: 对话场景介绍
