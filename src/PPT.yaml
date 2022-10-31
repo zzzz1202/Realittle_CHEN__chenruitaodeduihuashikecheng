@@ -5,11 +5,20 @@ $schema: Slideshow
 
   内容:
     - 文本: |
+       ## 　
        ##角色：毛毛
 
        <div style="bottom:0;">
-       <img src="https://static.cleword.cn/uploads/488d04a9/niHPlTiFrOxFXXFxUYZwy.webp.png" height="50%" width="50%" />
+       <img src="https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png" height="50%" width="50%" />
        你好呀，欢迎来到学习课堂！
+          <p><strong>
+            <ruby><rb>こんにちは</rb><rt>ko n ni chi wa</rt></ruby>
+            ！
+            <ruby><rb>日本語</rb><rt>ni hon go</rt></ruby>
+            <ruby><rb>クラス</rb><rt>ku ra su</rt></ruby>
+            <ruby><rb>へ</rb><rt>he</rt></ruby>
+            <ruby><rb>ようこそ</rb><rt>yo u ko so</rt></ruby>！
+          </strong></p>
        </div>
 
        <audio style="align:center;" id="皆さん_こんにちは" src="https://dict.youdao.com/dictvoice?audio=皆さん、こんにちは&le=jap&type=2" onprogress="
