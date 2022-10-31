@@ -20,7 +20,8 @@ $schema: Dialog
           我来啦!
           <audio src="https://dict.youdao.com/dictvoice?audio=皆さん、こんにちは&le=jp" onprogress="
           bgStyle = document.getElementById('dialog-scroller').style;
-          bgStyle.background='url(https://static.cleword.cn/uploads/e582cfb7/nyNf-kTLvVIEBYd2Pzpw-.webp.png) no-repeat 20px 100px '
+          bgStyle.background='url(https://static.cleword.cn/uploads/e582cfb7/nyNf-kTLvVIEBYd2Pzpw-.webp.png) no-repeat ';
+          background-origin:content-box;
           "
           controls/>
 
