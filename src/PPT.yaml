@@ -6,6 +6,8 @@ $schema: Slideshow
   内容:
     - 文本: |
        ## 这里是重点信息
+       <img src="https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png" height="50%" width="50%" />
+
 
         <audio style="align:center;" id="皆さん_こんにちは" src="https://dict.youdao.com/dictvoice?audio=皆さん、こんにちは&le=jap&type=2" onprogress="
           bgStyle = document.getElementById('slider').style;
