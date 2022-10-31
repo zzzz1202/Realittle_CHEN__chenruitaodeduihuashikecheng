@@ -16,7 +16,13 @@ $schema: Dialog
     - 发言:
         谁: 毛毛 # 姓名，必须跟创建好的 人物列表 姓名 对应
         说: 
-        - 我来啦 # 人物讲述的话
+        - |
+          我来啦!
+          <audio src="https://dict.youdao.com/dictvoice?audio=皆さん、こんにちは&le=jp" onprogress="
+          document.getElementById('dialog-scroller').style.background='url(\'https://static.cleword.cn/uploads/e582cfb7/nyNf-kTLvVIEBYd2Pzpw-.webp.png\') no-repeat 100px 100px'
+          "
+          controls/>
+
     - 图片:
         地址: https://static.cleword.cn/uploads/e582cfb7/RBL9yltsnxNmXRfNm-7NW.webp.png
         
