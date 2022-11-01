@@ -6,10 +6,10 @@ $schema: Slideshow
   内容:
     - 文本: |
        # 50音导学课
-       ##角色：毛毛
+       ##角色：老师（<ruby><rb>せんせい</rb><rt>se n se i</rt></ruby>）
 
        <div>
-       <img src="https://res.pandateacher.com/MEHHIJFJ1594180867994.png" height="50%" width="50%" />
+       
        <div style="
         padding:14px; 
         border-color: #2196F3;
@@ -25,15 +25,16 @@ $schema: Slideshow
             <ruby><rb>へ</rb><rt>he</rt></ruby>
             <ruby><rb>ようこそ</rb><rt>yo u ko so</rt></ruby>！
           </strong></p></div>
+          <img src="https://res.pandateacher.com/MEHHIJFJ1594180867994.png" height="60%" width="60%" />
        </div>
 
-       <audio style="align:center;" id="皆さん_こんにちは" src="https://dict.youdao.com/dictvoice?audio=皆さん、こんにちは&le=jap&type=2" onprogress="
+       <audio id="こんにちは_日本語クラスへようこそ" src="https://dict.youdao.com/dictvoice?audio=こんにちは～日本語クラスへようこそ&le=jp" autoplay onprogress="
           bgStyle = document.getElementById('slider').style;
           bgStyle.background='url(https://static.cleword.cn/uploads/e582cfb7/O9Def4tIS2aTRwu-B7IGv.webp.png) no-repeat center center';"/>
 
     - 文本: |
 
-       ##角色：大乾
+       ##角色：学生（<ruby><rb>がくせい</rb><rt>ga ku se i</rt></ruby>）
 
        <div>
        <img src="https://res.pandateacher.com/LZIIUJSH1593746026692.png" height="50%" width="50%" />
@@ -49,10 +50,12 @@ $schema: Slideshow
             <ruby><rb>お願い</rb><rt>o ne ga i</rt></ruby>
             <ruby><rb>します</rb><rt>shi ma su</rt></ruby>
           </strong></p></div>
+          <audio autoplay src="https://static.cleword.cn/uploads/e582cfb7/fBMqfkS_7RLxv9--5dn7w.mp3" 
+            onprogress="こんにちは_日本語クラスへようこそ.pause()"/>
        </div>
 
     - 文本: |
-       ##角色：毛毛
+       ##角色：老师（<ruby><rb>せんせい</rb><rt>se n se i</rt></ruby>）
 
        <div style="https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp">
        <img src="https://res.pandateacher.com/MEHHIJFJ1594180867994.png" height="50%" width="50%" />
@@ -62,8 +65,17 @@ $schema: Slideshow
         border-width: 6px; 
         background-color: white; 
         border-radius: 50px!important;"> 
-        知道日语和汉语的联系和区别么？
-        <p>你们知道怎么记忆50音么？</p>
+        知道日语和汉语的联系么？
+        <p><strong>
+            <ruby><rb>日本語</rb><rt>ni hon go</rt></ruby>
+            <ruby><rb>と</rb><rt>to</rt></ruby>
+            <ruby><rb>中国語</rb><rt>chuu goku　go</rt></ruby>
+            <ruby><rb>は</rb><rt>wa</rt></ruby>
+            <ruby><rb>どんな</rb><rt>do n na</rt></ruby>
+            <ruby><rb>関係</rb><rt>kan kei</rt></ruby>
+            <ruby><rb>が</rb><rt>ga</rt></ruby>
+            <ruby><rb>ありますか</rb><rt>a ri ma su ka</rt></ruby>
+          </strong></p>
        </div>
 
        <audio style="align:center;" id="皆さん" src="https://dict.youdao.com/dictvoice?audio=皆さん&le=jap&type=2" onprogress="
