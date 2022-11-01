@@ -37,7 +37,7 @@ $schema: Slideshow
        ##角色：学生（<ruby><rb>がくせい</rb><rt>ga ku se i</rt></ruby>）
 
        <div>
-       <img src="https://res.pandateacher.com/LZIIUJSH1593746026692.png" height="50%" width="50%" />
+        <img src="https://res.pandateacher.com/LZIIUJSH1593746026692.png" height="50%" width="50%" />
         <div style="
         background-color: #ffffff!important;
         padding: 14px;border-left: 6px solid #ccc!important;
@@ -50,14 +50,14 @@ $schema: Slideshow
             <ruby><rb>お願い</rb><rt>o ne ga i</rt></ruby>
             <ruby><rb>します</rb><rt>shi ma su</rt></ruby>
           </strong></p></div>
-          <audio autoplay src="https://static.cleword.cn/uploads/e582cfb7/fBMqfkS_7RLxv9--5dn7w.mp3" 
+          <audio autoplay id="初めまして" src="https://static.cleword.cn/uploads/e582cfb7/fBMqfkS_7RLxv9--5dn7w.mp3" 
             onprogress="こんにちは_日本語クラスへようこそ.pause()"/>
        </div>
 
     - 文本: |
        ##角色：老师（<ruby><rb>せんせい</rb><rt>se n se i</rt></ruby>）
 
-       <div style="https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp">
+       <div>
        <img src="https://res.pandateacher.com/MEHHIJFJ1594180867994.png" height="50%" width="50%" />
        <div style="
         padding:14px; 
@@ -69,28 +69,98 @@ $schema: Slideshow
         <p><strong>
             <ruby><rb>日本語</rb><rt>ni hon go</rt></ruby>
             <ruby><rb>と</rb><rt>to</rt></ruby>
-            <ruby><rb>中国語</rb><rt>chuu goku　go</rt></ruby>
-            <ruby><rb>は</rb><rt>wa</rt></ruby>
+            <ruby><rb>中国語</rb><rt>chuu goku go</rt></ruby>
+            <ruby><rb>　は　</rb><rt>　wa　</rt></ruby>
             <ruby><rb>どんな</rb><rt>do n na</rt></ruby>
             <ruby><rb>関係</rb><rt>kan kei</rt></ruby>
-            <ruby><rb>が</rb><rt>ga</rt></ruby>
-            <ruby><rb>ありますか</rb><rt>a ri ma su ka</rt></ruby>
+            <ruby><rb>が　</rb><rt>ga　</rt></ruby>
+            <ruby><rb>ありますか</rb><rt>a ri ma su ka</rt></ruby>？
           </strong></p>
-       </div>
 
-       <audio style="align:center;" id="皆さん" src="https://dict.youdao.com/dictvoice?audio=皆さん&le=jap&type=2" onprogress="
+          <audio id="日本語と中国語" src="https://dict.youdao.com/dictvoice?audio=日本語と中国語はどんな関係がありますか&le=jap&type=2" autoplay onprogress="
+          初めまして.pause();
           bgStyle = document.getElementById('slider').style;
           bgStyle.background='url(https://pic1.zhimg.com/v2-ea4947597c6856ff378f3565244b1998_b.webp) no-repeat center center';"/>
+       </div>
 
     - 文本: |
-       ##点击这里
-       ##跟我一起了解吧！
-       ##　　
+        ##角色：老师（<ruby><rb>せんせい</rb><rt>se n se i</rt></ruby>）
+
+        <div>
+        <img src="https://res.pandateacher.com/MEHHIJFJ1594180867994.png" height="50%" width="50%" />
+        <div style="
+          padding:14px; 
+          border-color: #2196F3;
+          border-width: 6px; 
+          background-color: white; 
+          border-radius: 50px!important;"> 
+          50音假名该怎么记忆？
+          <p><strong>
+              <ruby><rb>仮名</rb><rt>ka na</rt></ruby>
+              <ruby><rb>は</rb><rt>wa</rt></ruby>
+              <ruby><rb>どう</rb><rt>do u</rt></ruby>
+              <ruby><rb>覚えた</rb><rt>obo e ta</rt></ruby>
+              <ruby><rb>ほう</rb><rt>ho u</rt></ruby>
+              <ruby><rb>が</rb><rt>ga</rt></ruby>
+              <ruby><rb>いい</rb><rt>i i</rt></ruby>
+              ？
+          </strong></p>
+        </div>
+          <audio id="仮名覚え" src="https://dict.youdao.com/dictvoice?audio=仮名はどう覚えたほうがいい？&le=jap&type=2" autoplay onprogress="日本語と中国語.pause();"/>
+        </div>
+            
+
+
+    - 文本: |
+        ##角色：老师（<ruby><rb>せんせい</rb><rt>se n se i</rt></ruby>）
+
+        <div>
+        <img src="https://res.pandateacher.com/MEHHIJFJ1594180867994.png" height="50%" width="50%" />
+        <div style="
+          padding:14px; 
+          border-color: #2196F3;
+          border-width: 6px; 
+          background-color: white; 
+          border-radius: 50px!important;"> 
+          我们该怎么学日语？
+          <p><strong>
+            <ruby><rb>どうやって</rb><rt>do u ya t te</rt></ruby>
+            <ruby><rb>日本語</rb><rt>ni hon go</rt></ruby>
+            <ruby><rb>を</rb><rt>wo</rt></ruby>
+            <ruby><rb>勉強</rb><rt>ben kyou</rt></ruby>
+            <ruby><rb>すれば</rb><rt>su re ba</rt></ruby>
+            <ruby><rb>いい</rb><rt>i i</rt></ruby>
+            <ruby><rb>ですか</rb><rt>de su ka</rt></ruby>
+            ？
+          </strong></p>
+          </div>
+            <audio id="どうやって" src="https://dict.youdao.com/dictvoice?audio=どうやって日本語を勉強すればいいですか？&le=jap&type=2" autoplay onprogress="仮名覚え.pause();"/>
+          </div>
+
+    - 文本: |
+        ##点击这里
+        ##跟我一起了解吧！
+        ##　　
 
        
-       <img style="margin: 0 auto;border: 6px solid #ccc!important;" src="https://img.zcool.cn/community/01415f5996acdaa8012156038f6b78.gif" height="80%" width="80%" />
-       <div style="background-color: #ffffff!important;padding: 14px;border: 6px solid #ccc!important;border-color: #2196F3!important; border-radius: 50px!important;">
-        若木小课堂即将开始，请打开你的小本本，做好笔记噢~
-       </div>
+        <img style="margin: 0 auto;border: 6px solid #ccc!important;" src="https://img.zcool.cn/community/01415f5996acdaa8012156038f6b78.gif" height="80%" width="80%" />
+        <div style="background-color: #ffffff!important;padding: 14px;border: 6px solid #ccc!important;border-color: #2196F3!important; border-radius: 50px!important;">
+          <strong>
+            <ruby><rb>今</rb><rt>i ma</rt></ruby>
+            、
+            <ruby><rb>始め</rb><rt>haji me</rt></ruby>
+            <ruby><rb>ましょう</rb><rt>ma sho u</rt></ruby>
+          </strong>
+            ～
+        </div>
+
+        <audio autoplay src="https://dict.youdao.com/dictvoice?audio=いま、始めましょう&le=jap&type=2" autoplay onprogress="どうやって.pause();"/>
+
+    - 文本: |
+        ## 正在加载中……
+        ### 预计3s后进入主课堂
+        <img id="loading_img" style="margin: 0 auto;border: 6px solid #ccc!important;" src="https://img.zcool.cn/community/01415f5996acdaa8012156038f6b78.gif" height="80%" width="80%" onprogress="
+        setTimeout(function(){this.click(); }, 3000);
+        "/>
       
     - 调用: 对话场景介绍
