@@ -35,7 +35,7 @@ $schema: Dialog
         名词解释:
           - 名词: 对话
             解释: |
-              <iframe src="https://dict.youdao.com/result?word=皆さん&lang=ja" height="200px" width="100px"/>
+              <iframe src="https://dict.youdao.com/result?word=皆さん&lang=ja" height="400px" width="300px"/>
     - 发言:
         谁: 毛毛
         说:
