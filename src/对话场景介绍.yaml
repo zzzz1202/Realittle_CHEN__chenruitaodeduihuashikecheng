@@ -20,19 +20,18 @@ $schema: Dialog
     - 姓名: 大乾  
       方向: right   
       地址: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
-                 
-                  
-  内容:
-    
+                                   
+  内容:    
     - 大纲:
         标题: 对话支持markdown
         等级: 1
-  
+
     - 发言:
         谁: 毛毛
         说:
         - |
-          这个一个<ruby><rb>对话</rb><rt>dui hua　</rt></ruby>的示例
+          这是一个<ruby><rb>对话</rb><rt>dui hua　</rt></ruby>的示例
+          （我再空一行）
         名词解释:
           - 名词: 对话
             解释: |
