@@ -1,7 +1,7 @@
 {
   "name": "陈锐涛的对话式课程（试验）",
   "description": "123",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "main": "main",
   "input": "src",
   "output": "out",
