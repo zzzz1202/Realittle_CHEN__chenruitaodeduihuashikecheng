@@ -32,6 +32,13 @@ $schema: Dialog
         谁: 毛毛
         说:
         - 这个一个对话的示例
+        名词解释:
+          - 名词: 对话
+            解释: |
+              <iframe src="https://dict.youdao.com/result?word=皆さん&lang=ja" height="200px" width="100px"/>
+    - 发言:
+        谁: 毛毛
+        说:
         - 支持全量的 markdown 语法
         - |
           **加粗**，你看——**我这句话加粗了**
